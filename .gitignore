@@ -1,0 +1,24 @@
+# Conjuntos de datos
+*.csv
+!resultados_*.csv
+!metricas_*.csv
+
+# Modelos y pipelines
+*.joblib
+*.pkl
+
+# Bases de datos
+*.db
+*.db-wal
+*.db-shm
+
+# Entorno Python
+__pycache__/
+.venv/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos comprimidos
+*.zip
